@@ -1,0 +1,234 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:#020805;
+color:white;
+overflow-x:hidden;
+}
+
+/* CYBER GRID BACKGROUND */
+
+.grid-bg{
+position:fixed;
+width:100%;
+height:100%;
+background:
+linear-gradient(#00ff9d20 1px,transparent 1px),
+linear-gradient(90deg,#00ff9d20 1px,transparent 1px);
+background-size:60px 60px;
+z-index:-2;
+animation:gridMove 15s linear infinite;
+}
+
+@keyframes gridMove{
+0%{transform:translateY(0)}
+100%{transform:translateY(60px)}
+}
+
+
+
+/* PARTICLES */
+
+#particles{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:center;
+padding:20px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+font-size:22px;
+font-weight:bold;
+color:#00ff9d;
+}
+
+.logo img{
+width:45px;
+height:45px;
+border-radius:50%;
+border:2px solid #00ff9d;
+}
+
+
+
+/* HERO */
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+color:#00ff9d;
+text-shadow:0 0 20px #00ff9d;
+}
+
+.hero p{
+margin-top:10px;
+opacity:.7;
+}
+
+.download-btn{
+
+margin-top:30px;
+
+padding:15px 35px;
+
+background:#00ff9d;
+
+border:none;
+
+border-radius:40px;
+
+font-size:18px;
+
+cursor:pointer;
+
+box-shadow:0 0 20px #00ff9d;
+
+}
+
+
+
+/* APP PREVIEW */
+
+.preview{
+
+padding:100px 10%;
+
+text-align:center;
+
+}
+
+.preview-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.preview-grid img{
+
+width:100%;
+
+height:auto;
+
+border-radius:14px;
+
+box-shadow:0 0 20px #00ff9d40;
+
+}
+
+
+
+/* DEVELOPERS */
+
+.developers{
+
+padding:100px 10%;
+
+text-align:center;
+
+}
+
+.dev-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:40px;
+
+margin-top:40px;
+
+}
+
+.dev{
+
+text-align:center;
+
+}
+
+.dev img{
+
+width:140px;
+
+height:140px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:2px solid #00ff9d;
+
+}
+
+.dev h3{
+
+margin-top:15px;
+
+color:#00ff9d;
+
+}
+
+
+
+/* SCROLL ANIMATION */
+
+.reveal{
+
+opacity:0;
+
+transform:translateY(40px);
+
+transition:all 1s;
+
+}
+
+.reveal.active{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+
+footer{
+
+text-align:center;
+
+padding:40px;
+
+opacity:.6;
+
+}
